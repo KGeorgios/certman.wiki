@@ -4,7 +4,7 @@ Certman is an attempt to automate bulk issuing on certificates on Microsoft Regi
 
 Possible additions/improvements:
 
-A script to check certificates expiring soon
-Possible conversion to binary instead of using several utilities
-Addition of more cert utilities
-Parallel explanation of how certificates work, especially in the MS environment
+* A script to check certificates expiring soon
+* Possible conversion to binary instead of using several utilities
+* Addition of more cert utilities
+* Parallel explanation of how certificates work, especially in the MS environment
